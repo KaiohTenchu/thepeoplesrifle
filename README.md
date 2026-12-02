@@ -36,3 +36,6 @@ Corrections with sources are the most valuable contribution. For content edits, 
 
 ## License
 The code is MIT (`LICENSE`). The content, model and renders are CC BY 4.0 (`LICENSE-CONTENT.md`).
+
+## Deploys
+Every push to `main` deploys to production on Vercel. Pull requests get preview deployments.
