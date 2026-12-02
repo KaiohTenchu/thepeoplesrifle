@@ -1,0 +1,38 @@
+{
+  "id": "safety",
+  "number": 8,
+  "title": "Safety",
+  "kicker": "Chapter 8: Four rules, one lock, and real training",
+  "hook": "Every serious shooter learns the same four rules first. They are short enough to memorize in a minute and strict enough to follow for life.",
+  "body": [
+    "The four rules most widely taught in the United States are credited to Jeff Cooper, a Marine officer who founded the Gunsite Academy in Arizona. Wording differs from school to school. The meaning does not.",
+    "Rule one: treat every gun as if it is loaded. Rule two: never let the muzzle point at anything you are not willing to destroy. Rule three: keep your finger off the trigger until your sights are on the target and you have decided to shoot. Rule four: be sure of your target and what is beyond it.",
+    "The rules overlap on purpose. If one fails, another still prevents harm. A gun you think is empty, pointed in a safe direction, with your finger outside the trigger guard, cannot hurt anyone.",
+    "Rule four matters more with a rifle. A rifle bullet travels far and can pass through walls. Knowing your backstop is part of every shot.",
+    "Storage is the fifth rule in practice. The NRA's rule is to store guns so they are not accessible to unauthorized persons. Project ChildSafe, run by the NSSF, adds that ammunition should be locked up separately from firearms. Hiding a gun is not storing it.",
+    "Free help exists. Project ChildSafe has given out more than 41 million safety kits, each with a cable-style gun lock, through more than 15,000 law enforcement partners.",
+    "Protect your hearing and eyes every time. NIOSH recommends double hearing protection, earplugs under earmuffs, whenever a firearm is fired. Gunshot peaks routinely exceed its 140 decibel guideline.",
+    "Then get trained. A qualified instructor, a range safety briefing, and practice under supervision will teach what no web page can. Some states also set storage or training requirements by law, so check yours."
+  ],
+  "facts": [
+    { "label": "The four rules", "value": "Credited to Jeff Cooper, founder of Gunsite Academy", "source": "American Rifleman, Jeff Cooper: Father of Modern Pistol Shooting" },
+    { "label": "Free safety kits distributed", "value": "More than 41 million, with cable locks", "source": "NSSF Project ChildSafe" },
+    { "label": "Law enforcement partners", "value": "More than 15,000", "source": "NSSF Project ChildSafe" },
+    { "label": "NIOSH peak impulse noise guideline", "value": "140 dB SPL", "source": "CDC NIOSH" },
+    { "label": "NIOSH hearing advice for shooters", "value": "Earplugs plus earmuffs, every time", "source": "CDC NIOSH" }
+  ],
+  "callouts": [
+    { "title": "The four rules", "text": "1. Treat every gun as loaded. 2. Never point the muzzle at anything you are not willing to destroy. 3. Finger off the trigger until sights are on target. 4. Be sure of your target and what is beyond it." }
+  ],
+  "openLoop": "The rules have not changed in decades. The rifle has. Next: where the AR-15 goes from here.",
+  "sources": [
+    { "title": "Jeff Cooper: Father of Modern Pistol Shooting (American Rifleman)", "url": "https://www.americanrifleman.org/content/jeff-cooper-father-of-modern-pistol-shooting/" },
+    { "title": "Firearm Safety Rules: Jeff Cooper (Athlon Outdoors)", "url": "https://athlonoutdoors.com/article/firearm-safety-rules-jeff-cooper/" },
+    { "title": "The Rules of NRA Gun Safety (NRA Blog)", "url": "https://www.nrablog.com/articles/2015/7/the-rules-of-nra-gun-safety" },
+    { "title": "Project ChildSafe (NSSF)", "url": "https://www.nssf.org/safety/project-childsafe/" },
+    { "title": "Firearms Responsibility in the Home (Project ChildSafe brochure)", "url": "https://projectchildsafe.org/wp-content/uploads/2020/05/FirearmsResp15_small_1.pdf" },
+    { "title": "Get a Safety Kit (Project ChildSafe)", "url": "https://projectchildsafe.org/safety/get-a-safety-kit" },
+    { "title": "Noise exposure at firing ranges (CDC NIOSH)", "url": "https://stacks.cdc.gov/view/cdc/185948" },
+    { "title": "Prevention of Noise-Induced Hearing Loss from Recreational Firearms (CDC NIOSH)", "url": "https://stacks.cdc.gov/view/cdc/210834" }
+  ]
+}

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+.vercel/
+npm-debug.log*
+/screenshots/tmp/
+/qa/node_modules/
+/screenshots/
+
+.vercel
+blender/done.txt
+blender/error.txt

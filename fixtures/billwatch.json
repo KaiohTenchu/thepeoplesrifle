@@ -1,0 +1,64 @@
+{
+  "updated": "2026-12-01",
+  "bills": [
+    {
+      "id": "example-federal",
+      "jurisdiction": "Federal",
+      "billNumber": "H.R. 0000 (example)",
+      "title": "Example federal bill (fixture placeholder, not a real bill)",
+      "status": "Referred to committee",
+      "introduced": "2026-01-01",
+      "sponsors": [
+        {
+          "name": "Example Sponsor",
+          "office": "U.S. House",
+          "party": "X",
+          "state": "XX"
+        }
+      ],
+      "cosponsorCount": 0,
+      "whatItDoes": [
+        "Placeholder text so the layout can be tested before content/billwatch.json lands."
+      ],
+      "theCaseAgainst": [
+        {
+          "point": "Placeholder argument with a source link.",
+          "source": {
+            "title": "Congress.gov",
+            "url": "https://www.congress.gov/"
+          }
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/"
+    },
+    {
+      "id": "example-state",
+      "jurisdiction": "Example State",
+      "billNumber": "SB 0 (example)",
+      "title": "Example state bill (fixture placeholder, not a real bill)",
+      "status": "Failed in committee",
+      "introduced": "2026-02-01",
+      "sponsors": [
+        {
+          "name": "Example Senator",
+          "office": "State Senate",
+          "party": "Y",
+          "state": "XX"
+        }
+      ],
+      "whatItDoes": [
+        "Placeholder."
+      ],
+      "theCaseAgainst": [
+        {
+          "point": "Placeholder argument.",
+          "source": {
+            "title": "Example source",
+            "url": "https://www.congress.gov/"
+          }
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/"
+    }
+  ]
+}

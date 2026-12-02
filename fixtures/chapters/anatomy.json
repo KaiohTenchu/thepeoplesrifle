@@ -1,0 +1,25 @@
+{
+  "id": "anatomy",
+  "number": 3,
+  "title": "Anatomy",
+  "kicker": "[fixture] Every part, in its place",
+  "hook": "Two receivers, a few pins, and a stack of parts that all come apart by hand.",
+  "body": [
+    "The AR-15 splits into an upper and a lower receiver held by two pins.",
+    "The fire control group on civilian rifles is semi-automatic: one shot per trigger pull."
+  ],
+  "facts": [
+    {
+      "label": "Takedown pins joining upper and lower",
+      "value": "2",
+      "source": "https://en.wikipedia.org/wiki/AR-15_style_rifle"
+    }
+  ],
+  "openLoop": "Now you know the parts. Next: what they do in the time it takes to blink.",
+  "sources": [
+    {
+      "title": "AR-15 style rifle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/AR-15_style_rifle"
+    }
+  ]
+}

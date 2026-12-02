@@ -1,0 +1,34 @@
+{
+  "id": "origins",
+  "number": 1,
+  "title": "Origins",
+  "kicker": "[fixture] 1954 to 1959",
+  "hook": "The AR-15 started in an aircraft company, not an armoury.",
+  "body": [
+    "ArmaLite began in 1954 as a division of Fairchild Engine and Airplane Corporation. Its idea was simple: build small arms with the light alloys and plastics used in aircraft.",
+    "Eugene Stoner designed the AR-10 there. AR stands for ArmaLite Rifle, not assault rifle. A smaller version for a lighter cartridge became the AR-15."
+  ],
+  "facts": [
+    {
+      "label": "Year ArmaLite was founded",
+      "value": "1954",
+      "source": "https://en.wikipedia.org/wiki/ArmaLite"
+    },
+    {
+      "label": "What AR stands for",
+      "value": "ArmaLite Rifle",
+      "source": "https://en.wikipedia.org/wiki/AR-15_style_rifle"
+    }
+  ],
+  "openLoop": "ArmaLite had a rifle. It did not have the factory to build it. That is where Colt comes in.",
+  "sources": [
+    {
+      "title": "ArmaLite (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ArmaLite"
+    },
+    {
+      "title": "ArmaLite AR-15 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ArmaLite_AR-15"
+    }
+  ]
+}

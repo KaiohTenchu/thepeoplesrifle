@@ -1,0 +1,38 @@
+{
+  "id": "cycle",
+  "number": 4,
+  "title": "The Cycle",
+  "kicker": "Chapter 4: Eight steps, one trigger pull",
+  "hook": "Every time an AR-15 fires, it runs eight separate steps. It finishes all of them faster than you can blink.",
+  "body": [
+    "Military manuals and firearms examiners describe the cycle of operations as eight named steps. The names are plain: firing, unlocking, extracting, ejecting, cocking, feeding, chambering, locking. Every self-loading rifle does some version of them.",
+    "The AR-15 runs the cycle on its own gas. A small share of the propellant gas from each shot is tapped off and sent back to move the bolt carrier. The rest pushes the bullet out the muzzle.",
+    "Think of the cycle as a loop with two halves. On the way back, the rifle unlocks, pulls out the empty case, throws it clear, and resets the hammer. On the way forward, it picks up a new round, pushes it into the chamber, and locks.",
+    "The bolt carrier does most of the work. It moves back, and the action spring sends it forward again. The bolt rides inside it, rotating to lock and unlock as the carrier slides.",
+    "On a civilian AR-15 the loop stops after one shot. The hammer is caught and held until the shooter releases the trigger. Pulling it again starts the next cycle.",
+    "The order below starts at the trigger pull. Military manuals often start at feeding instead. The steps are the same; only the starting point on the loop differs."
+  ],
+  "facts": [
+    { "label": "Steps in the cycle", "value": "8", "source": "National Institute of Justice, Firearms Examiner Training" },
+    { "label": "What powers it", "value": "Propellant gas tapped from the barrel", "source": "Google Patents US2951424A" },
+    { "label": "Shots per trigger pull (civilian AR-15)", "value": "1", "source": "NSSF" }
+  ],
+  "steps": [
+    { "n": 1, "name": "Firing", "plain": "The hammer strikes the firing pin and the cartridge fires.", "detail": "Pulling the trigger releases the hammer, which hits the rear of the firing pin. The pin strikes the primer and ignites the powder. Expanding gas drives the bullet down the barrel." },
+    { "n": 2, "name": "Unlocking", "plain": "The bolt rotates and lets go of the barrel.", "detail": "As the bullet passes the gas port, gas travels through the gas tube into the bolt carrier. The carrier starts to move back. A cam pin riding in a slot turns the bolt so its lugs release from the barrel extension." },
+    { "n": 3, "name": "Extracting", "plain": "The empty case is pulled out of the chamber.", "detail": "The extractor on the bolt grips the rim of the spent case. As the bolt carrier group moves rearward, the case comes with it. Clean chambers matter here, which Vietnam taught the hard way." },
+    { "n": 4, "name": "Ejecting", "plain": "The empty case is thrown out the side.", "detail": "Once the case clears the chamber, a spring-loaded ejector in the bolt face pushes on one side of the case. The case pivots against the extractor and flies out the ejection port." },
+    { "n": 5, "name": "Cocking", "plain": "The hammer is pushed back and caught.", "detail": "The bolt carrier rides over the hammer and forces it down and back. The disconnector holds the hammer until the shooter releases the trigger. That reset is what keeps a semi-automatic rifle to one shot per pull." },
+    { "n": 6, "name": "Feeding", "plain": "The next round rises from the magazine.", "detail": "The action spring and buffer stop the carrier and send it forward. The magazine spring has pushed the next cartridge up. The bottom of the bolt catches the rim and strips it from the magazine." },
+    { "n": 7, "name": "Chambering", "plain": "The new round slides into the chamber.", "detail": "The bolt pushes the cartridge up the feed ramps and into the chamber. The extractor snaps over the case rim as the round seats. The rifle is now loaded again." },
+    { "n": 8, "name": "Locking", "plain": "The bolt rotates and locks to the barrel.", "detail": "As the carrier finishes its forward travel, the cam pin turns the bolt the other way. Its lugs rotate behind the lugs of the barrel extension. The rifle is sealed and ready for the next trigger pull." }
+  ],
+  "openLoop": "One question is left. How does gas from the barrel move a bolt it never touches directly? Next: the gas system.",
+  "sources": [
+    { "title": "US2951424A Gas operated bolt and carrier system (Google Patents)", "url": "https://patents.google.com/patent/US2951424" },
+    { "title": "Cycle of Fire Steps, Firearms Examiner Training (National Institute of Justice)", "url": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-08/cycle-fire-steps" },
+    { "title": "How an AR-15 Works (Athlon Outdoors)", "url": "https://athlonoutdoors.com/article/how-an-ar-15-works/" },
+    { "title": "Why AR-15s Aren't Machine Guns (NSSF)", "url": "https://www.nssf.org/articles/why-ar-15s-arent-machine-guns-shouldnt-be-assault-weapons/" },
+    { "title": "Ichord Report: What If Congress Had Let the M16 Die? (The Armory Life)", "url": "https://www.thearmorylife.com/ichord-report-congress-m16/" }
+  ]
+}

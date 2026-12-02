@@ -1,0 +1,18 @@
+{
+  "id": "modularity",
+  "number": 6,
+  "title": "Modularity",
+  "kicker": "[fixture] The Lego rifle",
+  "hook": "Swap the upper and you can have a different rifle in a minute.",
+  "body": [
+    "Standard interfaces let owners change barrels, stocks, optics and calibers."
+  ],
+  "facts": [],
+  "openLoop": "All that choice runs straight into the law.",
+  "sources": [
+    {
+      "title": "AR-15 style rifle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/AR-15_style_rifle"
+    }
+  ]
+}

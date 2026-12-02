@@ -1,0 +1,60 @@
+{
+  "id": "gas",
+  "number": 5,
+  "title": "The Gas System",
+  "kicker": "Chapter 5: Direct impingement vs the short-stroke piston",
+  "hook": "Stoner's rifle has no piston rod. The bolt carrier itself becomes the cylinder, and the gas does the pushing inside it.",
+  "body": [
+    "A self-loading rifle needs energy to reload itself. Most borrow it from the shot. A small port in the barrel lets some of the high-pressure gas escape behind the bullet, and that gas is put to work.",
+    "Many rifles of the 1950s sent that gas against a piston, which pushed an operating rod, which pushed the bolt. Stoner removed the rod. His gas tube carries the gas straight back into the bolt carrier.",
+    "Inside the carrier, the gas fills a small chamber between the carrier and the tail of the bolt. The bolt cannot move yet because it is locked to the barrel. So the carrier is pushed back instead. Stoner's 1956 patent describes this as a true expanding gas system, as opposed to the conventional impinging gas system.",
+    "Most people still call it direct impingement. Both names point at the same thing: no separate piston, fewer moving parts, and less weight out front. The tradeoff is that gas and carbon end up inside the receiver.",
+    "The main alternative is the short-stroke piston. Here a piston sits at the gas block. Gas hits it, it travels a short distance, and it shoves an operating rod against the bolt carrier. The hot gas stays out front.",
+    "Both systems work. Militaries have fielded both. The Marine Corps M27, adopted in 2011, uses a short-stroke piston. So does the SIG MCX design behind the Army's new M7. The standard M4 still runs on Stoner's original idea."
+  ],
+  "facts": [
+    { "label": "Stoner gas patent filed", "value": "August 14, 1956", "source": "Google Patents US2951424A" },
+    { "label": "Patent's own term", "value": "A true expanding gas system", "source": "Google Patents US2951424A" },
+    { "label": "Short-stroke piston AR in USMC service", "value": "M27 IAR, selected 2011", "source": "Heckler & Koch M27 product sheet" },
+    { "label": "Short-stroke piston lineage", "value": "HK416 piston derives from the HK G36", "source": "Wikipedia, Heckler & Koch HK416" }
+  ],
+  "compare": [
+    {
+      "system": "Direct impingement (Stoner expanding gas)",
+      "howItWorks": "Gas flows from the barrel port through the gas block and a thin gas tube into the gas key on the bolt carrier. It expands in a chamber between the carrier and the bolt, driving the carrier back. The carrier then unlocks the bolt.",
+      "pros": [
+        "Fewer parts and lighter weight toward the muzzle",
+        "The original military design, with decades of parts and knowledge behind it",
+        "Uses the standard AR buffer, spring, and bolt carrier layout"
+      ],
+      "cons": [
+        "Gas and carbon foul the bolt carrier group and receiver",
+        "Bolt carrier group runs hotter and needs regular cleaning and lubrication",
+        "Sensitive to ammunition and gas port balance, as early Vietnam powder problems showed"
+      ]
+    },
+    {
+      "system": "Short-stroke gas piston",
+      "howItWorks": "Gas from the barrel port pushes a short piston in the gas block. The piston moves only a short distance and strikes an operating rod, which pushes the bolt carrier back. Gas vents at the front of the rifle.",
+      "pros": [
+        "Less fouling and heat inside the receiver",
+        "Bolt carrier group stays cleaner between cleanings",
+        "Common in newer military designs such as the HK416 family and the SIG MCX"
+      ],
+      "cons": [
+        "More parts and added weight near the muzzle",
+        "Parts are often proprietary rather than standard AR components"
+      ]
+    }
+  ],
+  "openLoop": "Same receiver, different gas system, same magazine. That interchangeability is the secret behind the next chapter.",
+  "sources": [
+    { "title": "US2951424A Gas operated bolt and carrier system (Google Patents)", "url": "https://patents.google.com/patent/US2951424" },
+    { "title": "Heckler & Koch HK416 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_HK416" },
+    { "title": "M27 Product Sheet, Nov 2011 (Heckler & Koch USA)", "url": "https://hk-usa.com/wp-content/uploads/M27-Product-Sheet-NOV-4-2011.pdf" },
+    { "title": "The HK416: Heckler & Koch's Improved Fighting Rifle (American Rifleman)", "url": "https://www.americanrifleman.org/content/the-hk416-heckler-koch-s-improved-fighting-rifle" },
+    { "title": "Full Review: SIG Sauer MCX (Gun Digest)", "url": "https://gundigest.com/full-review-sig-sauer-mcx" },
+    { "title": "SIG MCX Spear (Wikipedia)", "url": "https://en.wikipedia.org/wiki/SIG_MCX_Spear" },
+    { "title": "Ichord Report: What If Congress Had Let the M16 Die? (The Armory Life)", "url": "https://www.thearmorylife.com/ichord-report-congress-m16/" }
+  ]
+}

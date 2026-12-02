@@ -1,0 +1,18 @@
+{
+  "id": "cycle",
+  "number": 4,
+  "title": "Cycle of Operations",
+  "kicker": "[fixture] Eight steps",
+  "hook": "Every shot runs the same eight steps.",
+  "body": [
+    "Firing, unlocking, extracting, ejecting, cocking, feeding, chambering and locking."
+  ],
+  "facts": [],
+  "openLoop": "What pushes the bolt carrier back in the first place? Gas.",
+  "sources": [
+    {
+      "title": "M16 rifle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/M16_rifle"
+    }
+  ]
+}

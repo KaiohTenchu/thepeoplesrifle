@@ -1,0 +1,18 @@
+{
+  "id": "safety",
+  "number": 8,
+  "title": "Safety",
+  "kicker": "[fixture] Four rules",
+  "hook": "Four rules cover almost every accident ever recorded.",
+  "body": [
+    "Treat every firearm as loaded. Store it locked. Get trained."
+  ],
+  "facts": [],
+  "openLoop": "The rifle is seventy years old. What comes next?",
+  "sources": [
+    {
+      "title": "Gun safety (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gun_safety"
+    }
+  ]
+}

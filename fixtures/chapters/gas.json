@@ -1,0 +1,19 @@
+{
+  "id": "gas",
+  "number": 5,
+  "title": "Gas System",
+  "kicker": "[fixture] Direct impingement and piston",
+  "hook": "Stoner turned the bolt carrier itself into the piston.",
+  "body": [
+    "In the Stoner system, gas runs back through a tube into the carrier and expands there.",
+    "A short-stroke piston keeps gas up front and uses a rod to push the carrier."
+  ],
+  "facts": [],
+  "openLoop": "The same receiver can run many barrels and cartridges. Why?",
+  "sources": [
+    {
+      "title": "Direct impingement (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gas-operated_reloading"
+    }
+  ]
+}

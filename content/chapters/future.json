@@ -1,0 +1,41 @@
+{
+  "id": "future",
+  "number": 9,
+  "title": "The Future",
+  "kicker": "Chapter 9: Quieter, smarter, new rounds, and a court decision",
+  "hook": "The Army is replacing the M4. The AR-15 is not going anywhere. Both of those things are true at once.",
+  "body": [
+    "Start with the soldier. On April 19, 2022, the Army awarded SIG Sauer the Next Generation Squad Weapon contract. The rifle fires a 6.8mm cartridge and is meant to replace the M4 and the M249 in close combat units. The Army called it the first time in 65 years it would field a new weapon system of this kind.",
+    "The rifle was type classified as the M7 in 2025. It is fielded with the XM157, a 1-8x magnified fire control with a ballistic computer to assist aiming, chosen from Vortex Optics in 2022. Optics are now part of the rifle, not an accessory, and the civilian market has moved the same way with red dots and magnified scopes.",
+    "Materials are the oldest part of the story. ArmaLite's founding idea was to bring aircraft alloys and plastics to a rifle, and its first prototypes used aluminum receivers and fiberglass stocks. The push for less weight that started there has never stopped.",
+    "Hearing is the quiet revolution. NIOSH sets 140 decibels as its peak impulse noise guideline, and unsuppressed gunfire exceeds it. In one NIOSH-linked study, suppressors cut AR-15 peak levels by 7 to 32 decibels. That helps, but NIOSH still advises earplugs and earmuffs.",
+    "The law around suppressors moved in 2025. Public Law 119-21 cut the federal NFA tax on suppressors and short-barreled rifles from $200 to $0, effective January 1, 2026. Machine guns and destructive devices still carry the $200 tax. How registration applies to the $0 items has been the subject of litigation and agency action in 2026, so check current ATF guidance.",
+    "New cartridges will keep arriving because the platform invites them. The .300 Blackout, 6.5 Grendel, and .224 Valkyrie each tried to stretch what an AR-size rifle can do. Expect more.",
+    "And the biggest open question sits with the Supreme Court. Viramontes v. Cook County and Grant v. Higgins ask whether bans on AR-15 style rifles are consistent with the Second Amendment. It would be the Court's first full decision on a ban of this kind. Whatever it says, laws vary by state and will keep changing, so check yours."
+  ],
+  "facts": [
+    { "label": "Next Generation Squad Weapon award", "value": "April 19, 2022, to SIG Sauer", "source": "army.mil" },
+    { "label": "New service cartridge", "value": "6.8mm", "source": "army.mil" },
+    { "label": "Suppressor effect on AR-15 peak noise (study)", "value": "7 to 32 dB reduction", "source": "PubMed 26821935 (NIOSH-linked)" },
+    { "label": "NFA tax on suppressors", "value": "$0 since January 1, 2026", "source": "Federal Register, 2026-09155" },
+    { "label": "Modern sporting rifles in circulation", "value": "32,091,000 since 1990 (NSSF estimate, 2026)", "source": "NSSF" }
+  ],
+  "callouts": [
+    { "title": "About the NSSF number", "text": "NSSF counts modern sporting rifles, a category that includes AR-15 style rifles, using industry and ATF production data from 1990 onward. It is an industry estimate, not a survey of owners." }
+  ],
+  "openLoop": "That is the whole rifle, from Stoner's bench to the Supreme Court. Want to go deeper on one piece? The blog takes each topic one post at a time.",
+  "sources": [
+    { "title": "Army officials brief the media on the Next Generation Squad Weapon (army.mil)", "url": "https://www.army.mil/article/255909/army_officials_brief_the_media_on_the_next_generation_squad_weapon" },
+    { "title": "U.S. Army Selects SIG SAUER Next Generation Squad Weapons System (SIG Sauer)", "url": "https://www.sigsauer.com/blog/us-army-selects-sig-sauer-next-generation-squad-weapons-system" },
+    { "title": "Revolutionizing Soldier firepower: US Army adopts next-gen weapons (army.mil)", "url": "https://www.army.mil/article/270462/revolutionizing_soldier_firepower_us_army_adopts_next_gen_weapons" },
+    { "title": "XM7 rifle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/XM7_rifle" },
+    { "title": "Colt M16 Semi-Automatic Rifle (NRA National Firearms Museum)", "url": "https://www.nramuseum.org/the-museum/the-galleries/wwii,-korea,-vietnam-and-beyond/case-67-modern-conflicts-vietnam-desert-storm/colt-m16-semi-automatic-rifle.aspx" },
+    { "title": "The ArmaLite Story (American Rifleman, NRA)", "url": "https://www.americanrifleman.org/content/the-armalite-story/" },
+    { "title": "Noise exposure at firing ranges (CDC NIOSH)", "url": "https://stacks.cdc.gov/view/cdc/185948" },
+    { "title": "Suppressor noise reduction study (PubMed 26821935)", "url": "https://pubmed.ncbi.nlm.nih.gov/26821935/" },
+    { "title": "Changes to National Firearms Act Tax Remittance Provisions (Federal Register via govinfo)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-08/html/2026-09155.htm" },
+    { "title": "The National Firearms Act and P.L. 119-21: Issues for Congress (Congressional Research Service)", "url": "https://www.everycrsreport.com/files/2025-09-24_IF13111_1afc7a1ba1aa6baca6f81a83b27e09c888cd4965.html" },
+    { "title": "Court grants several new cases (SCOTUSblog, June 30, 2026)", "url": "https://www.scotusblog.com/2026/06/court-grants-several-new-cases-including-on-whether-the-second-amendment-protects-possession-of-/" },
+    { "title": "Is media purposefully underreporting how many Americans own modern sporting rifles? (NSSF, Feb 2026)", "url": "https://www.nssf.org/articles/is-media-purposefully-underreporting-how-many-americans-own-modern-sporting-rifles/" }
+  ]
+}

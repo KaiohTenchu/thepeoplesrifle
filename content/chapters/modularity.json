@@ -1,0 +1,54 @@
+{
+  "id": "modularity",
+  "number": 6,
+  "title": "Modularity",
+  "kicker": "Chapter 6: Why people call it the Lego rifle",
+  "hook": "Keep the lower. Swap the upper. The same rifle can now fire a different cartridge, at a different range, for a different job.",
+  "body": [
+    "The two-pin split was a manufacturing choice in the 1950s. It turned into the AR's defining trait. Because the upper and lower separate so cleanly, the upper became a module.",
+    "A different upper can carry a different barrel length, a different gas system, or a different cartridge. Many of those cartridges were designed to fit the AR's existing magazine well and bolt face. That is no accident. The rifle's popularity pulled new cartridges toward it.",
+    "The most common pairing is 5.56x45mm NATO and its civilian cousin, .223 Remington. They look identical. They are not quite the same, and the difference matters for safety.",
+    "Barrel length is the second dial. The M16 used a 20 inch barrel. The M4 carbine cut that to 14.5 inches. For civilians, federal law treats a rifle with a barrel under 16 inches as a short-barreled rifle under the National Firearms Act, which brings extra rules.",
+    "Twist rate is the third dial. It describes how far a bullet travels down the barrel to make one full turn. Early AR-15s used a slow 1-in-14 twist. The M16 and M16A1 moved to 1-in-12. The M16A2 went to 1-in-7 to stabilize the heavier NATO bullet. Longer, heavier bullets need faster twist.",
+    "Rails finished the job. A flat top upper and a railed handguard turned sights, lights, and optics into bolt-on choices. The rifle stopped being a fixed design and became a standard that hundreds of companies build to.",
+    "One boundary stays fixed. Changing cartridge or barrel does not change how the trigger works. A civilian AR-15 remains semi-automatic, and NFA items carry their own federal rules. Laws vary by state."
+  ],
+  "facts": [
+    { "label": "Federal minimum rifle barrel length (non-NFA)", "value": "16 inches", "source": "26 U.S.C. 5845" },
+    { "label": "Leade, typical .223 Rem chamber", "value": "About 0.085 inch", "source": "SAAMI FAQ" },
+    { "label": "Leade, typical 5.56 NATO chamber", "value": "About 0.162 inch", "source": "SAAMI FAQ" },
+    { "label": ".300 Blackout conversion", "value": "Uses standard AR bolts and magazines; needs only a barrel change", "source": "Firearms News, History of the .300 AAC Blackout" },
+    { "label": "M16A2 twist rate", "value": "1 turn in 7 inches", "source": "Shooting Sports USA, Barrel Twist Rates" }
+  ],
+  "specs": [
+    { "label": "M16 rifle barrel", "value": "20 in" },
+    { "label": "M4 carbine barrel", "value": "14.5 in" },
+    { "label": "Civilian rifle minimum (federal, without NFA registration)", "value": "16 in" },
+    { "label": "Original AR-15 twist", "value": "1:14" },
+    { "label": "M16 / M16A1 twist", "value": "1:12" },
+    { "label": "M16A2 twist", "value": "1:7" },
+    { "label": ".223 Rem SAAMI maximum average pressure", "value": "55,000 psi" }
+  ],
+  "calibers": [
+    { "name": "5.56x45mm NATO", "notes": "The military cartridge and the AR's native round. A 5.56 chamber has a longer leade than a .223 chamber. SAAMI says 5.56 ammunition is not safe in a barrel marked .223 Remington." },
+    { "name": ".223 Remington", "notes": "The civilian commercial cartridge, with SAAMI specifications submitted by Remington in 1964. It is generally safe to fire .223 Rem in a 5.56 chamber. Some barrels are marked for both." },
+    { "name": ".300 AAC Blackout", "notes": "Developed by Advanced Armament Corp. to fire a .30 caliber bullet from a standard AR using existing bolts and magazines. Only the barrel changes. Popular with suppressors and subsonic loads." },
+    { "name": "6.5 Grendel", "notes": "Developed by Bill Alexander of Alexander Arms with Lapua ballistician Janne Pohjoispaa shortly after 2000. It keeps the AR-15 overall cartridge length but needs a bolt with a larger bolt face. It relies on high ballistic coefficient, not raw speed, for mild recoil and long-range performance." },
+    { "name": ".224 Valkyrie", "notes": "Introduced by Federal Premium in late 2017 to push the AR toward long-range target work with long, high-ballistic-coefficient .22 caliber bullets. SAAMI approved it in early 2018." },
+    { "name": "9mm Luger", "notes": "Pistol-caliber AR carbines usually run on blowback rather than gas. Many use dedicated lowers built for pistol magazines, such as Glock-pattern magazines." }
+  ],
+  "openLoop": "A rifle this flexible, owned by this many people, was bound to meet the law. Next: how the law has treated it, year by year.",
+  "sources": [
+    { "title": "SAAMI Frequently Asked Questions (5.56 in .223 chambers)", "url": "https://saami.org/faqs/" },
+    { "title": ".223 Remington vs. 5.56: What's in a Name? (American Rifleman)", "url": "https://www.americanrifleman.org/content/223-remington-vs-5-56-what-s-in-a-name/" },
+    { "title": "26 U.S. Code 5845, Definitions (Cornell LII)", "url": "https://www.law.cornell.edu/uscode/text/26/5845" },
+    { "title": "Barrel Twist Rates (Shooting Sports USA, NRA)", "url": "https://www.ssusa.org/articles/2017/5/3/barrel-twist-rates" },
+    { "title": "The History of the .300 AAC Blackout Cartridge (Firearms News)", "url": "https://www.firearmsnews.com/editorial/history-300-aac-blackout-cartridge/507831" },
+    { "title": "Behind the Bullet: 6.5 Grendel (American Hunter)", "url": "https://www.americanhunter.org/content/behind-the-bullet-6-5-grendel" },
+    { "title": "Federal Premium Ammunition and Savage Introduce New .224 Valkyrie (American Hunter)", "url": "https://www.americanhunter.org/articles/2017/12/15/federal-premium-ammunition-and-savage-introduce-new-224-valkyrie" },
+    { "title": "New .224 Valkyrie Cartridge Debuts at 2018 SHOT Show (Shooting Sports USA)", "url": "https://www.ssusa.org/articles/2018/2/6/new-224-valkyrie-cartridge-debuts-at-2018-shot-show" },
+    { "title": "9mm ARs: Pair of Wilson Combat AR9s (Gun Digest)", "url": "https://gundigest.com/rifles/ar-15/9mm-ars-pair-of-wilson-combat-ar9s" },
+    { "title": "The M4 Carbine (Gun Digest)", "url": "https://gundigest.com/article/m4-carbine" },
+    { "title": "The Keefe Report: The AR-15's Multi-Caliber Evolution (American Rifleman)", "url": "https://www.americanrifleman.org/articles/2020/10/28/the-keefe-report-the-ar-15s-multi-caliber-evolution" }
+  ]
+}

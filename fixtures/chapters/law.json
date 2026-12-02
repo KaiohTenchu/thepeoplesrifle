@@ -1,0 +1,18 @@
+{
+  "id": "law",
+  "number": 7,
+  "title": "The Law",
+  "kicker": "[fixture] Courts and Congress",
+  "hook": "Few products have a legal history this long.",
+  "body": [
+    "Federal law, Supreme Court rulings and state rules all shape ownership. Laws vary. Check yours."
+  ],
+  "facts": [],
+  "openLoop": "Law tells you what you may own. Safety tells you how to handle it.",
+  "sources": [
+    {
+      "title": "Second Amendment (Cornell LII)",
+      "url": "https://www.law.cornell.edu/constitution/second_amendment"
+    }
+  ]
+}

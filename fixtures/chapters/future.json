@@ -1,0 +1,18 @@
+{
+  "id": "future",
+  "number": 9,
+  "title": "The Future",
+  "kicker": "[fixture] What comes next",
+  "hook": "The design is old. The parts around it are not.",
+  "body": [
+    "Materials, optics, cartridges and court cases keep changing the platform."
+  ],
+  "facts": [],
+  "openLoop": "Keep going in the blog.",
+  "sources": [
+    {
+      "title": "AR-15 style rifle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/AR-15_style_rifle"
+    }
+  ]
+}

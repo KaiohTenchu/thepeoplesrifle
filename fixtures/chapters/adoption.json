@@ -1,0 +1,25 @@
+{
+  "id": "adoption",
+  "number": 2,
+  "title": "Adoption",
+  "kicker": "[fixture] Colt, Vietnam, the M16",
+  "hook": "The rifle went to war before it was ready.",
+  "body": [
+    "Colt bought the design in 1959 and sold it to the US military. It entered service as the M16.",
+    "Early problems in Vietnam led to the M16A1, then the M16A2 and the M4 carbine. Colt sold a semi-automatic civilian model, the SP1."
+  ],
+  "facts": [
+    {
+      "label": "Rights sold to Colt",
+      "value": "1959",
+      "source": "https://en.wikipedia.org/wiki/M16_rifle"
+    }
+  ],
+  "openLoop": "To see why those fixes worked, you have to take the rifle apart.",
+  "sources": [
+    {
+      "title": "M16 rifle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/M16_rifle"
+    }
+  ]
+}

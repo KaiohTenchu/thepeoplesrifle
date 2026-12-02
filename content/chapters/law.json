@@ -1,0 +1,59 @@
+{
+  "id": "law",
+  "number": 7,
+  "title": "The Law",
+  "kicker": "Chapter 7: From 1791 to the Supreme Court docket",
+  "hook": "One sentence written in 1791 still decides cases about a rifle designed in 1957. The most direct test yet reached the Supreme Court in December 2026.",
+  "body": [
+    "This chapter is a map, not an argument. It lists what Congress passed and what the Supreme Court held, with dates and sources. Readers on every side can check each line.",
+    "The Second Amendment was ratified in 1791 as part of the Bill of Rights. For most of American history, federal gun law was thin. That changed in 1934, when the National Firearms Act put a $200 tax and registration on machine guns, short-barreled rifles and shotguns, and silencers.",
+    "The Gun Control Act of 1968 built the modern system of federally licensed dealers and limited interstate sales. In 1986 the Firearm Owners Protection Act closed the civilian machine gun registry to guns made after May 19, 1986.",
+    "In 1994 Congress passed a federal ban on certain semi-automatic rifles it defined as assault weapons, along with large-capacity magazines. It had a 10-year sunset. Congress did not renew it, and it expired on September 13, 2004.",
+    "The Supreme Court then set the modern framework. In District of Columbia v. Heller (2008), it held that the Second Amendment protects an individual right to possess a firearm unconnected with service in a militia, and that the right is not unlimited. McDonald v. Chicago (2010) applied that right to the states. New York State Rifle and Pistol Association v. Bruen (2022) told courts to judge gun laws by the Amendment's text and the nation's historical tradition of firearm regulation.",
+    "In United States v. Rahimi (2024), the Court upheld, 8 to 1, a federal law disarming people under certain domestic violence restraining orders. In June 2025 it declined to hear a challenge to Maryland's rifle ban, though Justice Kavanaugh wrote that the Court should and presumably will address the AR-15 issue soon.",
+    "On June 30, 2026, the Court agreed to hear two consolidated challenges: Viramontes v. Cook County, from Illinois, and Grant v. Higgins, from Connecticut. Both ask whether bans on AR-15 style rifles are consistent with the Second Amendment. Oral argument was set for December 2, 2026. As of that date no decision had been issued.",
+    "Laws vary by state and change often. Roughly a dozen states and the District of Columbia restrict rifles they define as assault weapons, and many regulate magazines. Nothing here is legal advice. Check current federal, state, and local law before you buy, carry, transport, or store any firearm."
+  ],
+  "facts": [
+    { "label": "Heller decided", "value": "June 26, 2008", "source": "District of Columbia v. Heller, 554 U.S. 570 (Cornell LII)" },
+    { "label": "McDonald decided", "value": "June 28, 2010", "source": "McDonald v. City of Chicago, 561 U.S. 742 (Cornell LII)" },
+    { "label": "Bruen decided", "value": "June 23, 2022", "source": "NYSRPA v. Bruen, 597 U.S. 1 (Cornell LII)" },
+    { "label": "Federal ban in force", "value": "Sept 13, 1994 to Sept 13, 2004", "source": "Congressional Research Service" },
+    { "label": "AR-15 ban cases granted review", "value": "June 30, 2026 (Nos. 25-238, 25-566)", "source": "SCOTUSblog" },
+    { "label": "NFA tax on suppressors and short-barreled rifles", "value": "$0 since January 1, 2026; machine guns still $200", "source": "Federal Register, 2026-09155" }
+  ],
+  "callouts": [
+    { "title": "Check your law", "text": "Laws vary by state and change. This chapter is educational and is not legal advice. Check current federal, state, and local law, or ask a qualified attorney." },
+    { "title": "What Heller said, in its own words", "text": "The Second Amendment protects an individual right to possess a firearm unconnected with service in a militia. Like most rights, the Second Amendment right is not unlimited." }
+  ],
+  "timeline": [
+    { "year": 1791, "event": "The Second Amendment is ratified on December 15 as part of the Bill of Rights." },
+    { "year": 1934, "event": "The National Firearms Act is approved on June 26. It taxes and registers machine guns, short-barreled rifles and shotguns, and silencers. The tax is $200." },
+    { "year": 1968, "event": "The Gun Control Act is signed on October 22. It creates federal licensing for firearm dealers, manufacturers, and importers and limits interstate sales." },
+    { "year": 1986, "event": "The Firearm Owners Protection Act is approved on May 19. It bars civilian possession of machine guns made after that date." },
+    { "year": 1994, "event": "On September 13, the Violent Crime Control and Law Enforcement Act bars the manufacture, transfer, or possession of certain semi-automatic assault weapons and large-capacity magazines, with a 10-year sunset." },
+    { "year": 2004, "event": "The federal ban expires on September 13. Congress does not renew it." },
+    { "year": 2008, "event": "District of Columbia v. Heller, June 26: the Second Amendment protects an individual right to possess a firearm unconnected with militia service. D.C.'s handgun ban is struck down." },
+    { "year": 2010, "event": "McDonald v. Chicago, June 28: the Fourteenth Amendment makes the Second Amendment right fully applicable to the states." },
+    { "year": 2022, "event": "NYSRPA v. Bruen, June 23: New York's proper-cause carry rule is struck down. Courts must judge gun laws by text and historical tradition, not means-end balancing." },
+    { "year": 2024, "event": "United States v. Rahimi, June 21: the Court upholds, 8 to 1, the federal law disarming people subject to certain domestic violence restraining orders." },
+    { "year": 2025, "event": "June 2: the Court declines Snope v. Brown, a challenge to Maryland's rifle ban. July 4: Public Law 119-21 cuts the NFA tax on suppressors and short-barreled rifles to $0, effective January 1, 2026." },
+    { "year": 2026, "event": "June 30: the Court grants review in Viramontes v. Cook County and Grant v. Higgins on AR-15 style rifle bans. Oral argument is set for December 2. A decision is pending." }
+  ],
+  "openLoop": "The law tells you what you may own. It does not tell you how to handle it. Next: the four rules every owner learns first.",
+  "sources": [
+    { "title": "The Bill of Rights: A Transcription (National Archives)", "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript" },
+    { "title": "National Firearms Act (ATF)", "url": "https://www.atf.gov/rules-and-regulations/national-firearms-act" },
+    { "title": "Gun Control Act (ATF)", "url": "https://www.atf.gov/rules-and-regulations/gun-control-act" },
+    { "title": "Firearm Owners Protection Act, Pub. L. 99-308 (govinfo)", "url": "https://govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg449.pdf" },
+    { "title": "Federal Assault Weapons Ban: Legal Issues, RL32585 (Congressional Research Service)", "url": "https://stuff.mit.edu/afs/sipb.mit.edu/contrib/wikileaks-crs/wikileaks-crs-reports/RL32585.pdf" },
+    { "title": "District of Columbia v. Heller (Cornell LII)", "url": "https://www.law.cornell.edu/supremecourt/text/07-290" },
+    { "title": "McDonald v. City of Chicago (Cornell LII)", "url": "https://www.law.cornell.edu/supremecourt/text/08-1521" },
+    { "title": "New York State Rifle & Pistol Assn. v. Bruen (Cornell LII)", "url": "https://www.law.cornell.edu/supremecourt/text/20-843" },
+    { "title": "United States v. Rahimi (supremecourt.gov)", "url": "https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf" },
+    { "title": "Snope v. Brown, order and statements (supremecourt.gov)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" },
+    { "title": "Court grants several new cases, including on whether the Second Amendment protects possession of AR-15s (SCOTUSblog, June 30, 2026)", "url": "https://www.scotusblog.com/2026/06/court-grants-several-new-cases-including-on-whether-the-second-amendment-protects-possession-of-/" },
+    { "title": "Docket briefs, Nos. 25-238 and 25-566 (supremecourt.gov)", "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/431073/20261028173800503_25-238%20and%2025-566%20Brief.pdf" },
+    { "title": "Changes to National Firearms Act Tax Remittance Provisions (Federal Register via govinfo)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-08/html/2026-09155.htm" }
+  ]
+}

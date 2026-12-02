@@ -1,0 +1,52 @@
+{
+  "id": "origins",
+  "number": 1,
+  "title": "Origins",
+  "kicker": "Chapter 1: ArmaLite, Stoner, and an aircraft-company rifle",
+  "hook": "The most debated rifle in America started as a side project at an aircraft company. Its letters do not mean what most people think.",
+  "body": [
+    "In the early 1950s, a Lockheed patent lawyer named George Sullivan had an idea. Aircraft builders already knew how to work with light alloys and plastics. Why not build rifles the same way? On October 1, 1954, his venture became ArmaLite, a division of Fairchild Engine and Airplane Corporation.",
+    "Sullivan met Eugene Stoner at a shooting range and hired him as chief design engineer. Stoner was a former Marine aviation ordnance man with no engineering degree and a gift for mechanisms. ArmaLite tried shotguns, survival rifles, and prototypes that went nowhere. One design stuck.",
+    "That design was the AR-10, a 7.62mm rifle with an aluminum receiver and a fiberglass stock. ArmaLite sent prototypes to Springfield Armory for Army testing in the fall of 1956. It arrived late in a contest the Army had nearly decided, and the Army chose the design that became the M14.",
+    "The AR-10 still carried the idea that defines every AR since. In August 1956, Stoner filed a patent for a gas operated bolt and carrier system. Instead of a piston rod, gas from the barrel would drive the bolt carrier directly. The patent was granted on September 6, 1960.",
+    "In 1957, the Army's Continental Army Command asked for something lighter: a select-fire rifle in .223 caliber, about six pounds loaded with a 20-round magazine. ArmaLite engineers Robert Fremont and L. James Sullivan did the hard work of scaling the AR-10 down. It was not a simple shrink. Nearly every part had to be redrawn.",
+    "The result was the AR-15. The Army tested it in 1958 and asked for changes. The rifle performed well, but the service stayed with the M14. ArmaLite was short on money and factory capacity. In 1959 it licensed the AR-10 and AR-15 designs to Colt for $75,000 and a 4.5 percent royalty.",
+    "So what does AR mean? It comes from ArmaLite, the company. It is usually expanded as ArmaLite Rifle. It has never stood for assault rifle or automatic rifle. ArmaLite put the same prefix on many designs, from the AR-5 survival rifle to the later AR-18."
+  ],
+  "facts": [
+    { "label": "ArmaLite becomes a Fairchild division", "value": "October 1, 1954", "source": "American Rifleman, The ArmaLite Story" },
+    { "label": "Stoner gas system patent", "value": "US 2,951,424, filed Aug 14, 1956, issued Sep 6, 1960", "source": "Google Patents US2951424A" },
+    { "label": "Who scaled the AR-10 down", "value": "Robert Fremont and L. James Sullivan", "source": "American Rifleman, The ArmaLite Story" },
+    { "label": "Colt deal", "value": "1959: $75,000 plus a 4.5 percent royalty", "source": "American Rifleman, The ArmaLite Story" },
+    { "label": "What AR stands for", "value": "ArmaLite, the original maker", "source": "NSSF" }
+  ],
+  "timeline": [
+    { "year": 1954, "event": "ArmaLite becomes a division of Fairchild. Eugene Stoner joins as chief design engineer." },
+    { "year": 1956, "event": "AR-10 prototypes go to Springfield Armory for Army testing. Stoner files his gas operated bolt and carrier patent." },
+    { "year": 1957, "event": "The Army's Continental Army Command asks for a lighter .223 caliber rifle. Fremont and Sullivan scale the AR-10 down into the AR-15." },
+    { "year": 1958, "event": "The Army tests the AR-15 as a possible M14 replacement and requests design changes." },
+    { "year": 1959, "event": "ArmaLite licenses the AR-10 and AR-15 designs to Colt for $75,000 and a 4.5 percent royalty." },
+    { "year": 1960, "event": "Stoner's gas system patent is issued on September 6." },
+    { "year": 1962, "event": "The Air Force adopts the rifle. An initial purchase of 8,500 rifles is approved." },
+    { "year": 1964, "event": "Colt introduces the SP1, a semi-automatic AR-15 for civilian buyers. Military M16 production is underway." },
+    { "year": 1967, "event": "The XM16E1 is standardized as the M16A1 in February. A House subcommittee led by Rep. Richard Ichord investigates failures in Vietnam." },
+    { "year": 1982, "event": "The M16A2 is type classified, with a faster 1-in-7 barrel twist for heavier NATO bullets." },
+    { "year": 1983, "event": "The Marine Corps adopts the M16A2. The Army follows in 1986." },
+    { "year": 1994, "event": "The M4 carbine, with a 14.5 inch barrel and collapsible stock, is adopted. A federal ban on many semi-automatic rifles is signed on September 13." },
+    { "year": 2004, "event": "The federal ban expires on September 13 after its 10-year sunset." },
+    { "year": 2011, "event": "The Marine Corps selects the M27 Infantry Automatic Rifle, an AR-pattern rifle with a short-stroke piston." },
+    { "year": 2022, "event": "The Army awards SIG Sauer the Next Generation Squad Weapon contract, a 6.8mm rifle meant to replace the M4 in close combat units." },
+    { "year": 2026, "event": "NSSF estimates 32,091,000 modern sporting rifles have entered circulation in the US since 1990." }
+  ],
+  "openLoop": "ArmaLite had a brilliant rifle and no buyer. Colt was about to find out what it had bought.",
+  "sources": [
+    { "title": "The ArmaLite Story (American Rifleman, NRA)", "url": "https://www.americanrifleman.org/content/the-armalite-story/" },
+    { "title": "Colt M16 Semi-Automatic Rifle (NRA National Firearms Museum)", "url": "https://www.nramuseum.org/the-museum/the-galleries/wwii,-korea,-vietnam-and-beyond/case-67-modern-conflicts-vietnam-desert-storm/colt-m16-semi-automatic-rifle.aspx" },
+    { "title": "US2951424A Gas operated bolt and carrier system (Google Patents)", "url": "https://patents.google.com/patent/US2951424" },
+    { "title": "ArmaLite AR-15 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/ArmaLite_AR-15" },
+    { "title": "Eugene Stoner (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eugene_Stoner" },
+    { "title": "Why AR-15s Aren't Machine Guns (NSSF)", "url": "https://www.nssf.org/articles/why-ar-15s-arent-machine-guns-shouldnt-be-assault-weapons/" },
+    { "title": "Army officials brief the media on the Next Generation Squad Weapon (army.mil)", "url": "https://www.army.mil/article/255909/army_officials_brief_the_media_on_the_next_generation_squad_weapon" },
+    { "title": "Is media purposefully underreporting how many Americans own modern sporting rifles? (NSSF, Feb 2026)", "url": "https://www.nssf.org/articles/is-media-purposefully-underreporting-how-many-americans-own-modern-sporting-rifles/" }
+  ]
+}

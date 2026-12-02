@@ -1,0 +1,38 @@
+{
+  "id": "adoption",
+  "number": 2,
+  "title": "Adoption",
+  "kicker": "Chapter 2: Colt, Vietnam, and the rifle that had to be fixed in combat",
+  "hook": "The Army did not want this rifle. Then it took it to war before the problems were solved, and soldiers paid for the gap.",
+  "body": [
+    "Colt now owned the rights, and it went looking for customers. Its first sale was abroad, to Malaya, in 1959. At home the Air Force showed the most interest. In 1962 the Air Force adopted the rifle and an initial purchase of 8,500 was approved.",
+    "Field reports from Vietnam that same year were favorable. A light rifle with light ammunition let a soldier carry more of both. The Army ordered the rifle in quantity as the XM16E1, and M16 production was running by 1964.",
+    "Then came the trouble. By 1967, reports of rifles jamming in combat had reached the public and Congress. In May 1967 the House formed a special subcommittee chaired by Rep. Richard Ichord. It held hearings from May to August.",
+    "The subcommittee found several causes working together. The ammunition propellant had been changed from the extruded powder used in testing to a ball powder that left more fouling. It said the change was not supported or justified by test data. Chambers were not chrome plated, so they corroded and spent cases stuck. Many troops were issued rifles with no cleaning kits and no instructions.",
+    "The fixes were practical. Chrome-lined chambers became standard. Cleaning kits were issued, with a buttstock compartment to carry them. A forward assist let the shooter push a sluggish bolt closed. The improved rifle was standardized as the M16A1 on February 28, 1967.",
+    "Civilians got their own version early. In 1964 Colt introduced the SP1, a semi-automatic AR-15 sporter with a 20 inch barrel. It fired one shot per trigger pull. That is the line between the AR-15 sold to the public and the select-fire M16.",
+    "The rifle kept evolving. The M16A2 was type classified in 1982 with a faster 1-in-7 barrel twist to stabilize heavier NATO bullets. The Marine Corps adopted it in 1983 and the Army in 1986. In 1994 the M4 carbine arrived with a 14.5 inch barrel and a collapsible stock."
+  ],
+  "facts": [
+    { "label": "First service to adopt", "value": "US Air Force, 1962", "source": "NRA National Firearms Museum" },
+    { "label": "M16A1 standardized", "value": "February 28, 1967", "source": "American Rifleman, U.S. M16" },
+    { "label": "Ichord subcommittee hearings", "value": "May 15 to August 22, 1967", "source": "The Armory Life, Ichord Report" },
+    { "label": "Colt SP1 civilian release", "value": "1964, semi-automatic only", "source": "Gun Digest, AR-15 Sporter Model 6000" },
+    { "label": "M16A2 adoption", "value": "Marine Corps 1983, Army 1986", "source": "Shooting Sports USA, Barrel Twist Rates" },
+    { "label": "M4 carbine", "value": "Adopted 1994, 14.5 inch barrel", "source": "Gun Digest, The M4 Carbine" }
+  ],
+  "callouts": [
+    { "title": "Semi-auto vs select-fire", "text": "A civilian AR-15 fires one round per pull of the trigger. Military M16 and M4 rifles are select-fire. Federal law has barred civilian ownership of newly made machine guns since May 19, 1986." }
+  ],
+  "openLoop": "The M16A1 worked once its parts, powder, and training worked together. Next: what those parts actually are.",
+  "sources": [
+    { "title": "Colt M16 Semi-Automatic Rifle (NRA National Firearms Museum)", "url": "https://www.nramuseum.org/the-museum/the-galleries/wwii,-korea,-vietnam-and-beyond/case-67-modern-conflicts-vietnam-desert-storm/colt-m16-semi-automatic-rifle.aspx" },
+    { "title": "U.S. M16: A Half-Century of America's Combat Rifle (American Rifleman)", "url": "https://www.americanrifleman.org/articles/2017/9/20/us-m16-a-half-century-of-america-s-combat-rifle/" },
+    { "title": "Ichord Report: What If Congress Had Let the M16 Die? (The Armory Life)", "url": "https://www.thearmorylife.com/ichord-report-congress-m16/" },
+    { "title": "AR-15 Sporter (Model 6000) (Gun Digest)", "url": "https://gunvalues.gundigest.com/colt-s-patent-fire-arms-manufacturing-company/3086/ar-15-sporter-model-6000/" },
+    { "title": "Barrel Twist Rates (Shooting Sports USA, NRA)", "url": "https://www.ssusa.org/articles/2017/5/3/barrel-twist-rates" },
+    { "title": "The M4 Carbine (Gun Digest)", "url": "https://gundigest.com/article/m4-carbine" },
+    { "title": "Firearm Owners Protection Act, Pub. L. 99-308 (govinfo)", "url": "https://govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg449.pdf" },
+    { "title": "ArmaLite AR-15 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/ArmaLite_AR-15" }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "updated": "2026-12-02",
+  "label": "Bill Watch: advocacy",
+  "notice": "This section is advocacy, kept separate from the neutral education chapters. Bill numbers, sponsors, and status come from official records (congress.gov and govinfo bill status data, state legislature and state code sites). The arguments under The case against are opinion, built on the cited sources. Laws vary by state and change; this is not legal advice.",
+  "bills": [
+    {
+      "id": "us-hr3115-2025",
+      "jurisdiction": "United States (House)",
+      "billNumber": "H.R. 3115",
+      "title": "Assault Weapons Ban of 2025",
+      "status": "Introduced April 30, 2025 and referred to the House Committee on the Judiciary. No further action in the official record as of the govinfo bill status update of November 14, 2026.",
+      "introduced": "2025-04-30",
+      "sponsors": [
+        { "name": "Lucy McBath", "office": "U.S. Representative, Georgia 6th District", "party": "D", "state": "GA" }
+      ],
+      "cosponsorCount": 196,
+      "whatItDoes": [
+        "Makes it a federal crime to import, sell, make, transfer, or possess a semiautomatic assault weapon, with possession grandfathered for guns lawfully owned on the date of enactment.",
+        "Defines a covered rifle as any semiautomatic rifle that takes a detachable magazine and has just one listed feature: a pistol grip, forward grip, folding or telescoping stock, grenade launcher, barrel shroud, or threaded barrel.",
+        "Bans new magazines and other feeding devices that hold more than 15 rounds, with existing ones grandfathered.",
+        "Requires a licensed dealer and background check for private transfers of grandfathered rifles.",
+        "Adds a storage offense for grandfathered rifles accessible to prohibited persons.",
+        "Lets states spend federal Byrne grant money to buy back grandfathered rifles and magazines."
+      ],
+      "theCaseAgainst": [
+        { "point": "It targets the most common rifle in America. Heller protects arms in common use by law-abiding citizens. Justice Kavanaugh noted in 2025 that Americans own an estimated 20 to 30 million AR-15s and that they are legal in 41 of 50 states. A ban on a rifle owned by millions fails that test on its face.", "source": { "title": "Snope v. Brown, statement of Kavanaugh, J. (2025)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" } },
+        { "point": "The industry's own count is higher still. NSSF estimates 32,091,000 modern sporting rifles have entered circulation since 1990. That is not a niche weapon. That is an ordinary American rifle.", "source": { "title": "NSSF, February 2026", "url": "https://www.nssf.org/articles/is-media-purposefully-underreporting-how-many-americans-own-modern-sporting-rifles/" } },
+        { "point": "The features it bans are about fit, not firepower. A pistol grip, an adjustable stock, or a threaded barrel does not change how fast the rifle fires. The bill's own definition of a semiautomatic rifle says it needs a separate pull of the trigger for each shot.", "source": { "title": "H.R. 3115 text (govinfo)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3115ih/html/BILLS-119hr3115ih.htm" } },
+        { "point": "Rifles are a small slice of homicide. In the FBI's 2019 expanded homicide data, rifles of every kind were listed in 364 of 13,927 murders. Knives were listed in 1,476. Hands, fists, and feet in 600.", "source": { "title": "FBI Crime in the United States 2019, Expanded Homicide Data Table 8", "url": "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/expanded-homicide-data-table-8.xls" } },
+        { "point": "The country already ran this experiment. The Justice Department funded study of the 1994 ban found assault weapons were used in about 2 percent of gun crimes before the ban and concluded the researchers could not clearly credit the ban with any of the drop in gun violence.", "source": { "title": "Koper et al., Updated Assessment of the Federal Assault Weapons Ban (NIJ, 2004)", "url": "https://www.ojp.gov/pdffiles1/nij/grants/204431.pdf" } },
+        { "point": "Bruen puts the burden on the government to show a matching historical tradition. The Supreme Court itself, in Staples v. United States, described AR-15s as rifles that traditionally have been widely accepted as lawful possessions, a line Justice Kavanaugh quoted in 2025.", "source": { "title": "Snope v. Brown, statement of Kavanaugh, J. (2025), quoting Staples v. United States (1994)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" } }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3115"
+    },
+    {
+      "id": "us-s1531-2025",
+      "jurisdiction": "United States (Senate)",
+      "billNumber": "S. 1531",
+      "title": "Assault Weapons Ban of 2025",
+      "status": "Introduced April 30, 2025, read twice, and referred to the Senate Committee on the Judiciary. No further action in the official record as of the govinfo bill status update of August 10, 2026.",
+      "introduced": "2025-04-30",
+      "sponsors": [
+        { "name": "Adam B. Schiff", "office": "U.S. Senator", "party": "D", "state": "CA" }
+      ],
+      "cosponsorCount": 42,
+      "whatItDoes": [
+        "Same structure as H.R. 3115: a federal ban on importing, selling, making, transferring, or possessing semiautomatic assault weapons, with lawfully owned guns grandfathered.",
+        "Covers any semiautomatic rifle with a detachable magazine and one listed feature such as a pistol grip, adjustable stock, barrel shroud, or threaded barrel.",
+        "Sets the magazine limit tighter than the House bill: new devices holding more than 10 rounds are banned.",
+        "Requires dealer-run background checks for private transfers of grandfathered rifles and funds buybacks through Byrne grants."
+      ],
+      "theCaseAgainst": [
+        { "point": "Common use is the constitutional test, and the AR-15 passes it. Justice Kavanaugh wrote that petitioners have a strong argument that AR-15s are in common use by law-abiding citizens and therefore protected under Heller.", "source": { "title": "Snope v. Brown, statement of Kavanaugh, J. (2025)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" } },
+        { "point": "Heller already struck down a ban on an entire class of arms, handguns, because they are in common use by law-abiding citizens. The same logic reaches a rifle owned by millions.", "source": { "title": "District of Columbia v. Heller (2008), Cornell LII", "url": "https://www.law.cornell.edu/supremecourt/text/07-290" } },
+        { "point": "The research does not back the promise. RAND's review found assault weapon bans do not yet provide enough scientific evidence to indicate what their effects might be.", "source": { "title": "RAND, The Gun Laws That Work, and the Gun Laws That Don't (2022)", "url": "https://www.rand.org/pubs/commentary/2022/05/the-gun-laws-that-work-and-the-gun-laws-that-dont.html" } },
+        { "point": "It aims at the wrong target. FBI 2019 data lists rifles of every kind in 364 murders, fewer than knives and fewer than hands and fists.", "source": { "title": "FBI Expanded Homicide Data Table 8, 2019", "url": "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/expanded-homicide-data-table-8.xls" } }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1531"
+    },
+    {
+      "id": "us-s1370-2025",
+      "jurisdiction": "United States (Senate)",
+      "billNumber": "S. 1370",
+      "title": "Gas-Operated Semi-Automatic Firearms Exclusion Act (GOSAFE Act)",
+      "status": "Introduced April 9, 2025, read twice, and referred to the Senate Committee on Finance. No further action in the official record.",
+      "introduced": "2025-04-09",
+      "sponsors": [
+        { "name": "Martin Heinrich", "office": "U.S. Senator", "party": "D", "state": "NM" }
+      ],
+      "cosponsorCount": 21,
+      "whatItDoes": [
+        "Bans importing, selling, making, transferring, receiving, or possessing firearms on a federal list of prohibited gas-operated semi-automatic firearms, with lawfully made and owned guns grandfathered.",
+        "Defines gas-operated so broadly that it covers direct gas, piston, blowback, and recoil-operated designs.",
+        "Allows grandfathered guns to pass only to immediate family, through a licensed dealer.",
+        "Bans new magazines over 10 rounds, with a 15-round allowance for certain fixed-magazine handguns.",
+        "Directs the government to publish the list of prohibited firearms and fund buybacks through Byrne grants."
+      ],
+      "theCaseAgainst": [
+        { "point": "It says gas-operated and then defines the term to include blowback and recoil systems that use no tapped gas at all. That is not a narrow rule about AR-style gas systems. It is a definition built to reach far past them.", "source": { "title": "S. 1370 text (govinfo)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1370is/html/BILLS-119s1370is.htm" } },
+        { "point": "It hands the line-drawing to an agency list. A constitutional right should not depend on which models end up in the Federal Register.", "source": { "title": "S. 1370 text (govinfo)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1370is/html/BILLS-119s1370is.htm" } },
+        { "point": "Any listed rifle becomes property that can never be sold, only passed to immediate family through a dealer. Heller and Bruen protect the arms ordinary people choose, and the market shows what they chose.", "source": { "title": "NSSF, February 2026", "url": "https://www.nssf.org/articles/is-media-purposefully-underreporting-how-many-americans-own-modern-sporting-rifles/" } },
+        { "point": "The last federal ban gives no reason for confidence. The NIJ-funded evaluation could not clearly credit it with any of the decline in gun violence.", "source": { "title": "Koper et al., NIJ (2004)", "url": "https://www.ojp.gov/pdffiles1/nij/grants/204431.pdf" } }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1370"
+    },
+    {
+      "id": "us-hr2790-2025",
+      "jurisdiction": "United States (House)",
+      "billNumber": "H.R. 2790",
+      "title": "GOSAFE Act",
+      "status": "Introduced April 9, 2025 and referred to the House Committee on the Judiciary. No further action in the official record.",
+      "introduced": "2025-04-09",
+      "sponsors": [
+        { "name": "Lucy McBath", "office": "U.S. Representative, Georgia 6th District", "party": "D", "state": "GA" }
+      ],
+      "cosponsorCount": 86,
+      "whatItDoes": [
+        "House companion to S. 1370, listed in the official record as a related bill.",
+        "Creates a federal list of prohibited gas-operated semi-automatic firearms and bans new sales and transfers, with existing guns grandfathered.",
+        "Restricts magazines and funds buybacks through Byrne grants."
+      ],
+      "theCaseAgainst": [
+        { "point": "Same flaw as the Senate version: a definition of gas-operated wide enough to include recoil and blowback designs, and a ban list written by the executive branch.", "source": { "title": "S. 1370 companion text (govinfo)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1370is/html/BILLS-119s1370is.htm" } },
+        { "point": "The Supreme Court has agreed to decide whether AR-15 bans fit the Second Amendment. Writing a broader ban before that ruling invites years of litigation over a rifle legal in 41 states.", "source": { "title": "SCOTUSblog, June 30, 2026", "url": "https://www.scotusblog.com/2026/06/court-grants-several-new-cases-including-on-whether-the-second-amendment-protects-possession-of-/" } }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2790"
+    },
+    {
+      "id": "va-hb217-sb749-2026",
+      "jurisdiction": "Virginia",
+      "billNumber": "HB 217 / SB 749 (2026 Acts, chapters 1106 and 1107)",
+      "title": "Assault firearms and large capacity magazines",
+      "status": "Enacted in the 2026 session and signed by the Governor (release dated May 15, 2026). Codified at Va. Code 18.2-287.4:1, with exemptions keyed to July 1, 2026.",
+      "introduced": null,
+      "sponsors": [],
+      "whatItDoes": [
+        "Makes it a Class 1 misdemeanor to import, sell, manufacture, purchase, or transfer an assault firearm.",
+        "Lets people who lawfully bought and possessed a covered rifle before July 1, 2026 keep it, with limited transfer exceptions.",
+        "Bans the sale of magazines that hold more than 15 rounds, according to the Governor's office."
+      ],
+      "theCaseAgainst": [
+        { "point": "Virginia moved against the tide. Justice Kavanaugh noted AR-15s are legal in 41 of 50 states and called the states that ban them something of an outlier.", "source": { "title": "Snope v. Brown, statement of Kavanaugh, J. (2025)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" } },
+        { "point": "The law lets current owners keep their rifles. If those rifles are safe in the hands of existing owners, the case for denying the same rifle to the next law-abiding buyer is hard to make.", "source": { "title": "Va. Code 18.2-287.4:1", "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-287.4:1/" } },
+        { "point": "It was passed while the Supreme Court was preparing to rule on the exact question. Viramontes and Grant were granted on June 30, 2026 and argued December 2.", "source": { "title": "SCOTUSblog, June 30, 2026", "url": "https://www.scotusblog.com/2026/06/court-grants-several-new-cases-including-on-whether-the-second-amendment-protects-possession-of-/" } }
+      ],
+      "officialUrl": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-287.4:1/"
+    },
+    {
+      "id": "ri-s0359a-2025",
+      "jurisdiction": "Rhode Island",
+      "billNumber": "2025-S 0359A / 2025-H 5436A",
+      "title": "Rhode Island Assault Weapons Ban Act of 2025",
+      "status": "Enacted. Signed by the Governor on June 26, 2025. The ban on sale and manufacture takes effect July 1, 2026.",
+      "introduced": "2025-02-12",
+      "sponsors": [
+        { "name": "Louis P. DiPalma", "office": "Rhode Island State Senator, District 12", "party": "D", "state": "RI" },
+        { "name": "Jason Knight", "office": "Rhode Island State Representative, District 67", "party": "D", "state": "RI" }
+      ],
+      "whatItDoes": [
+        "Bans the manufacture, purchase, sale, or transfer of covered semi-automatic rifles, pistols, and shotguns from July 1, 2026.",
+        "Defines covered rifles by features, such as a detachable magazine plus a pistol grip, folding stock, or threaded barrel.",
+        "Lets current lawful owners keep their guns.",
+        "Sets penalties of up to 10 years in prison and a fine of up to $10,000, plus forfeiture."
+      ],
+      "theCaseAgainst": [
+        { "point": "Up to ten years in prison for selling a rifle that is legal in most of the country. That is a felony-scale penalty for a transaction the common-use test protects.", "source": { "title": "Rhode Island General Assembly press release", "url": "https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375762" } },
+        { "point": "The law concedes current owners are no threat by letting them keep their rifles. It then blocks the next law-abiding resident from buying the same one.", "source": { "title": "Rhode Island General Assembly press release", "url": "https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375762" } },
+        { "point": "Feature lists do not track danger. A pistol grip or a threaded barrel does not change rate of fire, and every covered rifle still fires once per trigger pull.", "source": { "title": "H 5436 Substitute A text", "url": "https://webserver.rilegislature.gov/BillText25/HouseText25/H5436A.htm" } }
+      ],
+      "officialUrl": "https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375762"
+    },
+    {
+      "id": "co-sb25-003-2025",
+      "jurisdiction": "Colorado",
+      "billNumber": "SB25-003",
+      "title": "Semiautomatic Firearms & Rapid-Fire Devices",
+      "status": "Enacted. Signed April 10, 2025 (2025 Session Laws, Chapter 68). Sales restrictions apply from August 1, 2026.",
+      "introduced": null,
+      "sponsors": [
+        { "name": "Tom Sullivan", "office": "Colorado State Senator, District 27", "party": "D", "state": "CO" },
+        { "name": "Julie Gonzales", "office": "Colorado State Senator, District 34", "party": "D", "state": "CO" },
+        { "name": "Andrew Boesenecker", "office": "Colorado State Representative, District 53", "party": "D", "state": "CO" },
+        { "name": "Meg Froelich", "office": "Colorado State Representative, District 3", "party": "D", "state": "CO" }
+      ],
+      "whatItDoes": [
+        "From August 1, 2026, bars the manufacture, sale, transfer, or purchase of semiautomatic rifles and shotguns with detachable magazines, unless the buyer qualifies through a state safety course.",
+        "Requires a sheriff-issued firearms course eligibility card, with a background check and fees, before a buyer can take the required course.",
+        "Lets a sheriff deny or revoke the card based on documented behavior suggesting danger, with judicial review.",
+        "Does not affect possession of rifles already owned."
+      ],
+      "theCaseAgainst": [
+        { "point": "It turns buying the most common rifle in America into a permission process. Bruen struck down a licensing scheme that let officials decide who had good enough reason to exercise a right.", "source": { "title": "NYSRPA v. Bruen (2022), Cornell LII", "url": "https://www.law.cornell.edu/supremecourt/text/20-843" } },
+        { "point": "The sheriff can deny the eligibility card on a judgment call about documented behavior, on top of the background check. Discretion at the front door of a constitutional right is the problem Bruen addressed.", "source": { "title": "SB25-003 bill summary, Colorado General Assembly", "url": "https://leg.colorado.gov/bills/SB25-003" } },
+        { "point": "Fees, a card, a course, and a records system all stand between a law-abiding adult and a rifle owned by tens of millions of Americans.", "source": { "title": "Snope v. Brown, statement of Kavanaugh, J. (2025)", "url": "https://www.supremecourt.gov/opinions/24pdf/24-203_5ie6.pdf" } }
+      ],
+      "officialUrl": "https://leg.colorado.gov/bills/SB25-003"
+    }
+  ]
+}

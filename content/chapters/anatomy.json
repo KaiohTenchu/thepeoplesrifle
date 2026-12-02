@@ -1,0 +1,51 @@
+{
+  "id": "anatomy",
+  "number": 3,
+  "title": "Anatomy",
+  "kicker": "Chapter 3: Eighteen parts, two halves, one idea",
+  "hook": "Pull two pins and an AR-15 opens like a book. Inside are fewer parts than you would guess, and each one has a single job.",
+  "body": [
+    "Every AR-15 is two assemblies joined by two pins. The lower receiver holds the trigger, the grip, the magazine, and the stock. The upper receiver holds the barrel, the bolt, and everything that handles gas and recoil.",
+    "That split is the reason the rifle is so easy to understand. Each half has a clear role. The lower decides when the rifle fires. The upper does the firing and the reloading.",
+    "In the United States, federal law treats the lower receiver as the regulated firearm. It carries the serial number. The upper, the barrel, and most other parts are treated as components.",
+    "Weight saving was the original idea. Stoner's team came from the aircraft world, so the receivers are aluminum forgings and the stock and grip are synthetic. In the 1950s that was radical for a service rifle.",
+    "Behind the receiver sits the buffer system: a tube, a weighted buffer, and a spring. It absorbs the bolt carrier's rearward travel and then pushes it forward again. That is why a standard AR stock cannot simply fold. The buffer tube is in the way.",
+    "The fire control group on a civilian AR-15 is semi-automatic. One pull of the trigger fires one round. The safety selector has two positions, SAFE and FIRE.",
+    "Tap any part name to light it up on the rifle and see what it does. Then watch the whole thing come apart and go back together."
+  ],
+  "facts": [
+    { "label": "Main assemblies", "value": "2, joined by a front pivot pin and a rear takedown pin", "source": "NRA National Firearms Museum" },
+    { "label": "Serialized part (US federal law)", "value": "Lower receiver", "source": "27 CFR 478.12(f)(1)(i)" },
+    { "label": "Receiver material", "value": "Aluminum, a choice borrowed from aircraft building", "source": "American Rifleman, The ArmaLite Story" },
+    { "label": "Civilian fire control", "value": "Semi-automatic: one shot per trigger pull", "source": "NSSF" }
+  ],
+  "parts": [
+    { "id": "lower_receiver", "name": "Lower receiver", "plain": "The serialized frame that holds the trigger, magazine, grip, and stock.", "detail": "The lower receiver is the part US federal law treats as the firearm, so it carries the serial number. It houses the fire control group, the magazine well, and the magazine release. The buffer tube threads into its rear." },
+    { "id": "upper_receiver", "name": "Upper receiver", "plain": "The top half that holds the barrel and the bolt carrier.", "detail": "The upper receiver is the housing for the barrel extension, the bolt carrier group, and the charging handle. It has an ejection port with a hinged dust cover. Modern uppers have a flat top rail for mounting sights." },
+    { "id": "barrel", "name": "Barrel", "plain": "The steel tube that spins and guides the bullet.", "detail": "Rifling inside the barrel spins the bullet so it flies point first. The rate of that spin, called the twist rate, is matched to bullet weight. A small port partway down the barrel bleeds off gas to run the action." },
+    { "id": "gas_block", "name": "Gas block", "plain": "Sits over the barrel's gas port and catches propellant gas.", "detail": "The gas block clamps or pins over a small hole drilled in the barrel. When the bullet passes that hole, high-pressure gas flows up into the block." },
+    { "id": "gas_tube", "name": "Gas tube", "plain": "A thin tube that carries gas back to the bolt carrier.", "detail": "The gas tube runs from the gas block back into the upper receiver. Its rear end fits into the gas key on top of the bolt carrier. This tube is the heart of Stoner's direct gas system." },
+    { "id": "handguard", "name": "Handguard", "plain": "Protects your hand from barrel heat and gives you a place to hold.", "detail": "Early handguards were two ribbed halves. Many modern handguards are free floated, meaning they attach only to the upper receiver and never touch the barrel. That can help accuracy and gives room for accessory rails." },
+    { "id": "muzzle_device", "name": "Muzzle device", "plain": "Manages flash or recoil at the end of the barrel.", "detail": "A flash hider breaks up the burning gas that leaves the muzzle so the shooter is less dazzled. A muzzle brake redirects gas to cut recoil and muzzle rise. Many muzzle devices also serve as a mount for a suppressor." },
+    { "id": "bolt_carrier", "name": "Bolt carrier", "plain": "The sliding block that cycles the action.", "detail": "The bolt carrier rides in the upper receiver and holds the bolt, the firing pin, and the cam pin. Gas from the gas tube drives it rearward. As it moves, a cam path rotates the bolt to lock and unlock." },
+    { "id": "bolt", "name": "Bolt", "plain": "Locks to the barrel and holds the cartridge in place for firing.", "detail": "The bolt has a ring of locking lugs that rotate into matching lugs on the barrel extension. It carries the extractor, which grips the case rim, and a spring-loaded ejector that throws the empty case clear. It is a rotating bolt, a design used across many modern rifles." },
+    { "id": "charging_handle", "name": "Charging handle", "plain": "The T-shaped handle you pull to load the first round.", "detail": "The charging handle sits at the rear of the upper receiver, above the buffer tube. Pulling it draws the bolt carrier back. It stays still while the rifle fires." },
+    { "id": "buffer_tube", "name": "Buffer tube", "plain": "The tube behind the receiver that holds the buffer and spring.", "detail": "Also called the receiver extension, the buffer tube screws into the back of the lower receiver. The stock slides or mounts on it. Its length and diameter differ between rifle and carbine patterns." },
+    { "id": "buffer", "name": "Buffer", "plain": "A weighted plug that cushions the bolt carrier.", "detail": "The buffer sits between the bolt carrier and the action spring. Weights inside it soften the carrier's impact and help prevent bounce when the bolt closes. Different weights are used to tune how smoothly a rifle cycles." },
+    { "id": "action_spring", "name": "Action spring", "plain": "The spring that returns the bolt carrier forward.", "detail": "Often called the buffer spring, it compresses as the carrier moves back. It then drives the carrier forward again to strip and chamber the next round. A worn spring can cause feeding problems." },
+    { "id": "stock", "name": "Stock", "plain": "Braces the rifle against the shoulder.", "detail": "The original stock was a fixed synthetic design. The M4 introduced a collapsible stock that adjusts for length. The stock also covers the buffer tube." },
+    { "id": "pistol_grip", "name": "Pistol grip", "plain": "The handle your firing hand holds.", "detail": "The grip sits below and behind the trigger and puts the wrist at a natural angle. On the AR it is a separate part fixed to the lower receiver with a screw. Its shape is a matter of fit and comfort." },
+    { "id": "trigger_group", "name": "Trigger group", "plain": "The semi-automatic trigger, hammer, and safety selector.", "detail": "On a civilian AR-15 the fire control group is semi-automatic. It is made up of the trigger, the hammer, a disconnector that holds the hammer back until the trigger is released, and the safety selector. One pull of the trigger fires one round." },
+    { "id": "magazine", "name": "Magazine", "plain": "The detachable box that holds and feeds cartridges.", "detail": "A spring and follower push cartridges up into the path of the bolt. The original military requirement called for a 20-round magazine. Magazine capacity limits vary by state." },
+    { "id": "rail_optic", "name": "Rail and optic", "plain": "The mounting rail and the sight or scope on top.", "detail": "A flat top upper has a standardized rail for sights and optics. Common choices include red dot sights, magnified scopes, and folding iron sights. The rail turned the AR into a platform for whatever sighting system fits the job." }
+  ],
+  "openLoop": "Now you know the parts. Next: watch them move together, eight steps, in a fraction of a second.",
+  "sources": [
+    { "title": "The ArmaLite Story (American Rifleman, NRA)", "url": "https://www.americanrifleman.org/content/the-armalite-story/" },
+    { "title": "Colt M16 Semi-Automatic Rifle (NRA National Firearms Museum)", "url": "https://www.nramuseum.org/the-museum/the-galleries/wwii,-korea,-vietnam-and-beyond/case-67-modern-conflicts-vietnam-desert-storm/colt-m16-semi-automatic-rifle.aspx" },
+    { "title": "US2951424A Gas operated bolt and carrier system (Google Patents)", "url": "https://patents.google.com/patent/US2951424" },
+    { "title": "Definition of frame or receiver, 27 CFR 478.12 (Cornell LII)", "url": "https://www.law.cornell.edu/cfr/text/27/478.12" },
+    { "title": "Why AR-15s Aren't Machine Guns (NSSF)", "url": "https://www.nssf.org/articles/why-ar-15s-arent-machine-guns-shouldnt-be-assault-weapons/" },
+    { "title": "AR-15 style rifle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/AR-15_style_rifle" }
+  ]
+}
